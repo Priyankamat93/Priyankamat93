@@ -1,10 +1,34 @@
-- 👋 Hi, I’m @Priyankamat93 a technical writer
-- 👀 I’m interested in writing technical documents
-- 🌱 I’m currently learning how to freelance 
-- 💞️ I’m looking to collaborate on any open source projects to gain experience and to showcase my work for better opportunities.
-- 📫 You can reach me at arrowheadauthor@gmail.com
+# Hi, I'm Priyanka 👋
 
-<!---
-Priyankamat93/Priyankamat93 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+**Technical Writer | API Documentation | Developer Documentation | Enterprise Software**
+
+I'm an experienced Technical Writer with a background in creating clear, structured and user-focused technical documentation for enterprise software products and technology platforms.
+
+My experience includes API documentation, product documentation, user guides, configuration guides, troubleshooting content, release notes and technical content for complex software solutions.
+
+### Technical Skills & Tools
+
+- **API Documentation:** REST APIs, Swagger, OpenAPI, Postman, JSON
+- **Documentation Tools:** MadCap Flare, Confluence, Microsoft Word
+- **Version Control:** Git, GitHub, GitLab
+- **Technical Knowledge:** HTML, CSS, SQL, Python fundamentals
+- **Documentation Practices:** Structured authoring, content maintenance, version control and SME collaboration
+
+### Currently Exploring
+
+- Markdown and advanced GitHub workflows
+- Docs-as-code practices
+- OpenAPI specifications and API documentation
+- Docusaurus and documentation site publishing
+- Developer-focused documentation and SDK guides
+
+### What You'll Find Here
+
+This GitHub profile is where I showcase practical technical writing projects, API documentation samples, documentation workflows and hands-on learning exercises.
+
+I'm interested in collaborating on meaningful technical projects and connecting with professionals in the technical writing and developer documentation community.
+
+### Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/priyanka-m-03913216b/)
+- [Medium](https://medium.com/@priyankamat93)
